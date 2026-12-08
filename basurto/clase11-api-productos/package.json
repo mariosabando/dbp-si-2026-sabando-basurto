@@ -1,0 +1,1 @@
+{"name":"clase11-api-productos","version":"1.0.0","description":"Practica 11 - API REST de productos","main":"server.js","scripts":{"start":"node server.js"},"dependencies":{"express":"^5.1.0"}}
