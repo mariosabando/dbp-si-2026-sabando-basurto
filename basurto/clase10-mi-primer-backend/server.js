@@ -16,7 +16,7 @@ app.get('/mensaje', (req, res) => {
 app.get('/integrantes', (req, res) => {
     res.send(`
         <h1>Integrantes</h1>
-        <p>Nombre: Mario Joe Sabando Pazmiño</p>
+        <p>Nombre: Kevin Ariel Basurto Zambrano</p>
         <p>Asignatura: Desarrollo Basado en Plataformas (SI) </p>
     `);
 });
